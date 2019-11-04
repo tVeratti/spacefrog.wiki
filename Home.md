@@ -1,6 +1,6 @@
 # Space Frog (Title TBD)
 
-3D platformer where the player solves puzzles set in a space station beset by crisis. Various hazards and sequence puzzles block the player's progress and must be overcome in order to save the station and hibernating crew.
+3D platformer where the player solves puzzles set in a space station beset by crisis. The main ship diagnostic AI has gone offline and repairs must be activated manually. Various hazards and sequence puzzles block the player's progress and must be overcome in order to save the station and hibernating crew.
 
 ## Hazards
 ### Fire
